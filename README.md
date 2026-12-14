@@ -43,4 +43,4 @@ The `sql` folder contains the SQL scripts used to create the database, perform b
 See [`reports/Business_Insights.md`](reports/Business_Insights.md) for the project's summary and findings.
 
 ## Author
-Data Analyst Aspirant
+Sadhanshu Rajesh Sonone
